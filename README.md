@@ -1,5 +1,5 @@
 # Overview
-This repository contains the one of the main results of the paper referenced below the predicted probability of Ips typographus damage in 2022:
+This repository contains the one of the main results of the paper referenced below "the predicted probability of Ips typographus damage in 2022":
 
 Pulgarín Díaz, J.A., Melin, M., Mehtätalo, L., Polade, S., Aalto, J., Peltola, H., Tikkanen, O.-P. Stand, landscape and climatic attributes contributing to the probability of Ips typographus damage in Finland.
 https://doi.org/10.1016/j.foreco.2025.123436
